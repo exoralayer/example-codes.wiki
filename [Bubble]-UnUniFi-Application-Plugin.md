@@ -7,13 +7,15 @@ This is mainly composed of `API calls` and `Elements`.
 
 UnUniFi Application Plugin depends on the following projects.
 
-- https://github.com/cosmos-client/cosmos-client-ts
-- https://github.com/cosmos-client/ununifi-ts
+- [cosmos-client-ts](https://github.com/cosmos-client/cosmos-client-ts)
+- [ununifi-ts](https://github.com/cosmos-client/ununifi-ts)
 
 ## How to install
 
 Open your App source page and select `Plugins` in the sidebar.
 Install the latest plugin `UnUniFi Application`.
+
+![plugin](https://user-images.githubusercontent.com/29295263/192484786-328707cb-dcef-42a6-9775-e81fe2794650.jpg)
 
 ## Elements
 
@@ -21,6 +23,8 @@ Element supports the transmission of transactions to the UnUniFi blockchain.
 
 On `Design` in the sidebar, Add Visual elements `UnUniFi App nftmint` or `UnUniFi App marketplace`.
 Set element's properties chain_id, etc. or use default value.
+
+![element](https://user-images.githubusercontent.com/29295263/192485033-926bed7b-7d2e-4186-ba68-d5f7299ade80.jpg)
 
 In `UnUniFi Application`, 2 Elements are available.
 `UnUniFi App nftmint` & `UnUniFi App marketplace`
@@ -38,6 +42,8 @@ This element supports the following transactions.
 
 On `Workflow` in the sidebar, add Element Actions and set value: class_id, etc.
 Each Element Action issues Events such as `class_created` when the process is completed.
+
+![element_action](https://user-images.githubusercontent.com/29295263/192485002-d437a91f-873a-460d-9b1e-682244399af9.jpg)
 
 The specification of the transaction sending function requires that users has installed Keplr Chrome Plugin.
 Please encourage users to install it.
@@ -69,6 +75,7 @@ API calls can be used simply by installing the plugin.
 It can be used in the Input Box's Placeholder and other places where Insert dynamic data can be used.
 
 Insert dynamic data > Get data from an external API > UnUniFi NFT - All Listed Classes, etc.
+![api_call](https://user-images.githubusercontent.com/29295263/192485077-f7d36900-399b-4f57-b726-9a80ead91890.jpg)
 
 API calls supports the following GET methods in the UnUniFi API.
 
