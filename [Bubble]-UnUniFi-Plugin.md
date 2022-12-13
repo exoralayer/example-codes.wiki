@@ -22,7 +22,7 @@ First, Add Plugin's Element to your App and set some parameters.
 
 Second, in Keplr Element, enter information about the chain to be connected.
 
-![keplr-param](https://user-images.githubusercontent.com/29295263/207234030-2b091324-5bdc-456a-beef-a8b0cfee0156.png)
+![keplr-param](https://user-images.githubusercontent.com/29295263/207309400-e088ccea-3bea-4fde-910f-13f6c111d889.png)
 
 Next, in Cosmos Tx Basis Element, enter same infomation as Keplr and Keplr Element's `public_key` & `address`. Also, set any `log_level`.
 
