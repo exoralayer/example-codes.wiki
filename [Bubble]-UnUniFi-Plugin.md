@@ -49,7 +49,7 @@ In `set_msg`, `type_url` & `value` are needed to set. Set from UnUniFi Plugin El
 
 Third, add signature in Keplr. set `sign` by Keplr when `tx_created` event. Set `authInfoHex`, `accountNumString` & `bodyHex` from Cosmos SDK Tx Basis Element.
 
-![workflow-keplr](https://user-images.githubusercontent.com/29295263/207237537-24d216e0-1018-41d5-9d32-d47d4e1ce924.png)
+![workflow-keplr](https://user-images.githubusercontent.com/29295263/207309078-7c2b265b-72ff-41e1-b020-472e27beee8f.png)
 
 Finally, broadcast transaction. use `broadcast_tx` by Cosmos SDK Tx Basis when `sined` event. Set `signed_body_hex`, `signed_auth_info_hex` & `signature` from Keplr Element.
 
